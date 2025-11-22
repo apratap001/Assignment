@@ -118,11 +118,11 @@ Make your changes.
 
 If you have any questions or suggestions, feel free to reach out:
 
-**Email:** ankitbisht9837@gmail.com
+**Email:** anujrajput555.nr@gmail.com
 
-**LinkedIn:** https://www.linkedin.com/in/ankitb-webd9905/
+**LinkedIn:** https://www.linkedin.com/in/anujpratap01/
 
-**GitHub:** https://github.com/ankitbisht020
+**GitHub:** https://github.com/Apratap123/shortern-link
  
  
  
